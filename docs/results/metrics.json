@@ -1,0 +1,39 @@
+{
+  "model": "model/tfjs_4cat",
+  "dataset": "FER2013 test split, classes: angry, happy, neutral, sad",
+  "n_test_images": 5212,
+  "per_class_count": {
+    "angry": 958,
+    "happy": 1774,
+    "neutral": 1233,
+    "sad": 1247
+  },
+  "accuracy": 0.6946,
+  "macro_f1": 0.6716,
+  "confusion_matrix": [
+    [
+      557,
+      59,
+      172,
+      170
+    ],
+    [
+      71,
+      1550,
+      108,
+      45
+    ],
+    [
+      65,
+      107,
+      819,
+      242
+    ],
+    [
+      117,
+      117,
+      319,
+      694
+    ]
+  ]
+}
