@@ -1,0 +1,33 @@
+# --- Secrets (never commit) ---
+firmware/**/secrets.h
+kaggle.json
+.env
+
+# --- Local working folders ---
+kaynak/
+test/
+
+# --- Datasets (download link in README) ---
+fer2013*/
+*.zip
+*.csv
+
+# --- Large model files (published via GitHub Releases) ---
+*.h5
+*.keras
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Arduino build output ---
+build/
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
