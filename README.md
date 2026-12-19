@@ -4,6 +4,8 @@
 
 Real-time facial emotion recognition in the browser (TensorFlow.js), connected to an ESP32-S3 device that reacts with an LCD message, RGB light and music.
 
+**Live demo:** https://osamag35.github.io/edge-emotion-bear/ (emotion recognition only; see [Getting started](#getting-started) for using it with the device)
+
 **Target scenario:** a plush teddy bear that "sees" how you feel and plays a matching song.
 **Current status:** the plush bear has **not** been built. The working prototype is the ESP32-S3 circuit (LCD, RGB LED, buttons, buzzer, DFPlayer Mini + speaker) driven by the web app.
 
