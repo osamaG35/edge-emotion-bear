@@ -121,7 +121,6 @@ python training/evaluate_4cat.py --data path/to/fer2013/test
 ## Known limitations
 
 - FER2013 images are low-resolution and posed differently from live webcam faces, so real-world accuracy can differ from the test numbers.
-- The reset button on the device clears its state, but the web page waits for a different field (`tekrar_dene` vs. `sifirlandi`), so it does not restart prediction automatically.
 - Communication is plain HTTP on the local network without authentication; intended for a private hotspot only.
 
 ## Tech stack
