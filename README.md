@@ -128,3 +128,7 @@ python training/evaluate_4cat.py --data path/to/fer2013/test
 ## Tech stack
 
 TensorFlow / Keras (training, Colab) · TensorFlow.js · face-api.js · ESP32-S3 (Arduino) · DFPlayer Mini · NumPy · scikit-learn · Matplotlib
+
+## License
+
+[MIT](LICENSE)
